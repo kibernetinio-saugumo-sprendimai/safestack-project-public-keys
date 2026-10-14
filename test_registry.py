@@ -1,3 +1,5 @@
+import base64
+import hashlib
 import json
 import unittest
 from pathlib import Path
@@ -43,6 +45,15 @@ class KeyRegistryTests(unittest.TestCase):
             fingerprint_b64(projects["project-018"]["public_key"]),
             "cf748daff8695375496791d67ca963e0add179e5065cbc50295fcce1b51bd6e4"
         )
+
+    def test_pi5_vpn_release_key_fingerprint(self):
+        key_path = REPO_DIR / "release-signing" / "safestack-pi5-vpn-2026-10-14.pub"
+        fields = key_path.read_text(encoding="utf-8").split()
+        self.assertGreaterEqual(len(fields), 2)
+        self.assertEqual(fields[0], "ssh-ed25519")
+        key_blob = base64.b64decode(fields[1], validate=True)
+        fingerprint = base64.b64encode(hashlib.sha256(key_blob).digest()).decode("ascii").rstrip("=")
+        self.assertEqual(fingerprint, "4M3iJl8DNaGgqnDrKPaElv1/Fmsx1G2JRLEaaWgWkHg")
 
 
 if __name__ == "__main__":
