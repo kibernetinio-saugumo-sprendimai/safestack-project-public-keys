@@ -55,6 +55,15 @@ class KeyRegistryTests(unittest.TestCase):
         fingerprint = base64.b64encode(hashlib.sha256(key_blob).digest()).decode("ascii").rstrip("=")
         self.assertEqual(fingerprint, "4M3iJl8DNaGgqnDrKPaElv1/Fmsx1G2JRLEaaWgWkHg")
 
+    def test_pi5_vpn_freedom_release_key_fingerprint(self):
+        key_path = REPO_DIR / "release-signing" / "safestack-pi5-freedom-2026-11-19.pub"
+        fields = key_path.read_text(encoding="utf-8").split()
+        self.assertGreaterEqual(len(fields), 2)
+        self.assertEqual(fields[0], "ssh-ed25519")
+        key_blob = base64.b64decode(fields[1], validate=True)
+        fingerprint = base64.b64encode(hashlib.sha256(key_blob).digest()).decode("ascii").rstrip("=")
+        self.assertEqual(fingerprint, "8iWFNuowL9M6KkjPu88d8FByrtHdrIpLmwG7dInV2AY")
+
 
 if __name__ == "__main__":
     unittest.main()
