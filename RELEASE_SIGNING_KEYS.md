@@ -4,6 +4,16 @@ This file lists public SSH Ed25519 keys used to sign release hash manifests.
 They are separate from the root-signed project identity registry in
 `public-project-keys.json`.
 
+## SafeStack Pi 5 VPN release key — active from 2026-11-28
+
+- **Fingerprint:** `SHA256:JDrvyyMGzADQo31/4qZvi05/hMmaogS1UziAiKyL/Z0`
+- **Algorithm:** SSH Ed25519
+- **Purpose:** `safestack-Pi-5-VPN/release/safestack-pi5.sha256`
+- **Public key:** [`release-signing/safestack-pi5-vpn-2026-11-28.pub`](release-signing/safestack-pi5-vpn-2026-11-28.pub)
+- **Repository:** `kibernetinio-saugumo-sprendimai/safestack-Pi-5-VPN`
+- **First signed commit:** [`994ae2677425be4ed63e9a57fd6134d9002b77c4`](https://github.com/kibernetinio-saugumo-sprendimai/safestack-Pi-5-VPN/commit/994ae2677425be4ed63e9a57fd6134d9002b77c4)
+- **Rotation date:** `2026-11-28`
+
 ## SafeStack Pi 5 VPN Freedom release key — active from 2026-11-19
 
 - **Fingerprint:** `SHA256:8iWFNuowL9M6KkjPu88d8FByrtHdrIpLmwG7dInV2AY`
@@ -13,14 +23,17 @@ They are separate from the root-signed project identity registry in
 - **Repository:** `kibernetinio-saugumo-sprendimai/safestack-PI5-VPN-Freedom`
 - **Rotation date:** `2026-11-19`
 
-## SafeStack Pi 5 VPN release key — active from 2026-10-14
+## SafeStack Pi 5 VPN release key — historical (2026-10-14 to 2026-11-28)
 
 - **Fingerprint:** `SHA256:4M3iJl8DNaGgqnDrKPaElv1/Fmsx1G2JRLEaaWgWkHg`
 - **Algorithm:** SSH Ed25519
-- **Purpose:** `safestack-Pi-5-VPN/release/safestack-pi5.sha256`
+- **Purpose:** historical `safestack-Pi-5-VPN/release/safestack-pi5.sha256` releases prior to 2026-11-28
 - **Public key:** [`release-signing/safestack-pi5-vpn-2026-10-14.pub`](release-signing/safestack-pi5-vpn-2026-10-14.pub)
 - **Repository:** `kibernetinio-saugumo-sprendimai/safestack-Pi-5-VPN`
 - **First signed commit:** [`82f0897400f9612753c35c201c45f226d29793ed`](https://github.com/kibernetinio-saugumo-sprendimai/safestack-Pi-5-VPN/commit/82f0897400f9612753c35c201c45f226d29793ed)
+
+Superseded for new `safestack-Pi-5-VPN` releases on 2026-11-28 by
+`release-signing/safestack-pi5-vpn-2026-11-28.pub`.
 
 ## Previous shared Pi 5 release key — historical
 
